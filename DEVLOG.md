@@ -23,3 +23,5 @@
 
 ## 2026-12-04
 - Forks created: fujinet-fujitzee, fujinet-texasholdem, fujinet-battleship, fujinet-blackjack, fujinet-fujirkle (all level with FujiNet's main). Hub README links them.
+- Pushed: the hub, and fujinet-fujitzee branch c64u.
+- Texas Hold'em: its C64 client (bank 2 graphics, PETSCII strings, like 5 Card Stud's) gets the same Ultimate network as 5 Card Stud: `make c64 C64U=1`, branch c64u. src/network.c and src/appkey.c are left out of that build; src/c64/c64u_io.c has getResponse and file app keys. The normal C64 build is unchanged. Tested in VICE against the Texas Hold'em server built from FujiNetWIFI/servers: setup, AI Room 6 bots, pre-flop to the flop, a call sent. The C64 welcome screen still says "5 card stud" (upstream).

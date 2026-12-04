@@ -16,7 +16,7 @@ back to the FujiNet team as a pull request.
 | **5 Card Stud** | Poker against people and bots | [fujinet-apps](https://github.com/sidchoudhuri/fujinet-apps/tree/c64u/5cardstud) (`c64u`) | `fcs-c64u.d64` | C64 Ultimate, U64 Elite II |
 | **ISS tracker and APOD** | Where the International Space Station is now, and NASA's Astronomy Picture of the Day | [fujinet-apps](https://github.com/sidchoudhuri/fujinet-apps/tree/c64u-iss-apod/iss-apod) (`c64u-iss-apod`) | `iss-apod.d64` | Hardware |
 | **Fujitzee** | The FujiNet dice game, against people and bots | [fujinet-fujitzee](https://github.com/sidchoudhuri/fujinet-fujitzee/tree/c64u) (`c64u`) | `fujitzee-c64u.d64` | VICE only |
-| **Texas Hold'em** | Poker | [fujinet-texasholdem](https://github.com/sidchoudhuri/fujinet-texasholdem) | | Planned |
+| **Texas Hold'em** | Poker | [fujinet-texasholdem](https://github.com/sidchoudhuri/fujinet-texasholdem/tree/c64u) (`c64u`) | `texasholdem-c64u.d64` | VICE only |
 | **Battleship** | Fuji Battleships, up to four players | [fujinet-battleship](https://github.com/sidchoudhuri/fujinet-battleship) | | Planned |
 | **Blackjack** | Blackjack against the dealer | [fujinet-blackjack](https://github.com/sidchoudhuri/fujinet-blackjack) | | Planned |
 | **Fujirkle** | A push-your-luck dice game | [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle) | | Planned |

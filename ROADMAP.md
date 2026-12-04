@@ -19,12 +19,14 @@
 - [x] C64 port (multicolour text, sprites, SID) with the Ultimate network
 - [x] Tested in VICE against the real server
 - [x] Fork created (sidchoudhuri/fujinet-fujitzee)
-- [ ] Branch c64u pushed
+- [x] Branch c64u pushed
 - [ ] Tested on hardware
 - [ ] Pull request to FujiNetWIFI/fujinet-fujitzee
 
 ## Next games
-- [ ] Texas Hold'em: add the Ultimate network to its existing C64 client
+- [x] Texas Hold'em: the Ultimate network on its existing C64 client (make c64 C64U=1), tested in VICE
+- [ ] Texas Hold'em: tested on hardware
+- [ ] Texas Hold'em: its C64 welcome screen still says "5 card stud" (upstream)
 - [ ] Battleship: add the Ultimate network, finish its C64 client (work in progress upstream)
 - [ ] Blackjack: new C64 port
 - [ ] Fujirkle: new C64 port
