@@ -1,0 +1,39 @@
+# ROADMAP: FujiNet on the C64 Ultimate
+
+## 5 Card Stud
+- [x] C64 Ultimate build over the Command Interface's network target
+- [x] Startup check for the Command Interface and network, with menu paths
+- [x] Tested on a C64 Ultimate (firmware 1.2.1) and a U64 Elite II (firmware 3.15a)
+- [x] Public tables through the relay
+- [ ] Retry when the public relay is waking up (503)
+- [ ] Pull request to FujiNetWIFI/fujinet-apps
+
+## ISS tracker and APOD
+- [x] Relay /c64/apod route and C64 program
+- [x] Tested on hardware
+- [x] Title and key rows on the picture (relay 1.3.4)
+- [ ] Confirm stepping back through days on hardware
+- [ ] Pull request to FujiNetWIFI/fujinet-apps
+
+## Fujitzee
+- [x] C64 port (multicolour text, sprites, SID) with the Ultimate network
+- [x] Tested in VICE against the real server
+- [x] Fork created (sidchoudhuri/fujinet-fujitzee)
+- [ ] Branch c64u pushed
+- [ ] Tested on hardware
+- [ ] Pull request to FujiNetWIFI/fujinet-fujitzee
+
+## Next games
+- [ ] Texas Hold'em: add the Ultimate network to its existing C64 client
+- [ ] Battleship: add the Ultimate network, finish its C64 client (work in progress upstream)
+- [ ] Blackjack: new C64 port
+- [ ] Fujirkle: new C64 port
+
+## Hub
+- [x] README, DEVLOG, ROADMAP
+- [ ] Disks in Releases
+- [ ] Topics on the hub, relay and forks (fujinet-c64u)
+
+## Later
+- [ ] News, Lobby and other apps with C64 clients
+- [ ] A general fujinet-lib backend for the Command Interface
