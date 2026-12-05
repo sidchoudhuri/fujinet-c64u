@@ -24,10 +24,11 @@
 - [ ] Pull request to FujiNetWIFI/fujinet-fujitzee
 
 ## Next games
-- [x] Texas Hold'em: the Ultimate network on its existing C64 client (make c64 C64U=1), tested in VICE
+- [x] Texas Hold'em (pushed): the Ultimate network on its existing C64 client (make c64 C64U=1), tested in VICE
 - [ ] Texas Hold'em: tested on hardware
 - [ ] Texas Hold'em: its C64 welcome screen still says "5 card stud" (upstream)
-- [ ] Battleship: add the Ultimate network, finish its C64 client (work in progress upstream)
+- [x] Battleship: the Ultimate network, and the Atari's graphics in place of the unfinished C64 ones; tested in VICE (2 and 4 players)
+- [ ] Battleship: tested on hardware; a full game to the end screen
 - [ ] Blackjack: new C64 port
 - [ ] Fujirkle: new C64 port
 
