@@ -28,8 +28,9 @@
 - [ ] Texas Hold'em: tested on hardware
 - [ ] Texas Hold'em: its C64 welcome screen still says "5 card stud" (upstream)
 - [x] Battleship: the Ultimate network, and the Atari's graphics in place of the unfinished C64 ones; tested in VICE (2 and 4 players)
-- [ ] Battleship: tested on hardware; a full game to the end screen
-- [ ] Blackjack: new C64 port
+- [ ] Battleship (pushed): tested on hardware; a full game to the end screen
+- [x] Blackjack: new C64 port from the Atari client, tested in VICE (2- and 4-bot tables, themes, menu, quit)
+- [ ] Blackjack: tested on hardware
 - [ ] Fujirkle: new C64 port
 
 ## Hub

@@ -18,7 +18,7 @@ back to the FujiNet team as a pull request.
 | **Fujitzee** | The FujiNet dice game, against people and bots | [fujinet-fujitzee](https://github.com/sidchoudhuri/fujinet-fujitzee/tree/c64u) (`c64u`) | `fujitzee-c64u.d64` | VICE only |
 | **Texas Hold'em** | Poker | [fujinet-texasholdem](https://github.com/sidchoudhuri/fujinet-texasholdem/tree/c64u) (`c64u`) | `texasholdem-c64u.d64` | VICE only |
 | **Battleship** | Fuji Battleship, up to four players | [fujinet-battleship](https://github.com/sidchoudhuri/fujinet-battleship/tree/c64u) (`c64u`) | `battleship-c64u.d64` | VICE only |
-| **Blackjack** | Blackjack against the dealer | [fujinet-blackjack](https://github.com/sidchoudhuri/fujinet-blackjack) | | Planned |
+| **Blackjack** | Blackjack against the dealer, up to five players | [fujinet-blackjack](https://github.com/sidchoudhuri/fujinet-blackjack/tree/c64u) (`c64u`) | `blackjack-c64u.d64` | VICE only |
 | **Fujirkle** | A push-your-luck dice game | [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle) | | Planned |
 
 The disks are in [Releases](https://github.com/sidchoudhuri/fujinet-c64u/releases).
@@ -79,7 +79,7 @@ for what's next.
 The games and apps are by the [FujiNet](https://fujinet.online) team
 ([FujiNetWIFI](https://github.com/FujiNetWIFI)) and its contributors,
 including 5 Card Stud by Eric Carr, which the other card and dice games build
-on, and the ISS tracker by Thomas Cherryhomes. Each fork's README has its
+on, Blackjack by Rich Stephens, and the ISS tracker by Thomas Cherryhomes. Each fork's README has its
 full credits. The C64
 Ultimate ports, the APOD viewer and the relay are by Sid Choudhuri (m0nde).
 
