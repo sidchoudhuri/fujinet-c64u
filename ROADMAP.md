@@ -5,7 +5,7 @@
 - [x] Startup check for the Command Interface and network, with menu paths
 - [x] Tested on a C64 Ultimate (firmware 1.2.1) and a U64 Elite II (firmware 3.15a)
 - [x] Public tables through the relay
-- [ ] Retry when the public relay is waking up (503)
+- [x] Retry when the public relay is waking up (503): all seven programs, up to 5 more tries 3 seconds apart
 - [ ] Pull request to FujiNetWIFI/fujinet-apps
 
 ## ISS tracker and APOD
@@ -26,7 +26,7 @@
 ## Next games
 - [x] Texas Hold'em (pushed): the Ultimate network on its existing C64 client (make c64 C64U=1), tested in VICE
 - [ ] Texas Hold'em: tested on hardware
-- [ ] Texas Hold'em: its C64 welcome screen still says "5 card stud" (upstream)
+- [x] Texas Hold'em: its C64 welcome screen said "5 card stud" (upstream); now "texas holdem"
 - [x] Battleship: the Ultimate network, and the Atari's graphics in place of the unfinished C64 ones; tested in VICE (2 and 4 players)
 - [ ] Battleship (pushed): tested on hardware; a full game to the end screen
 - [x] Blackjack: new C64 port from the Atari client, tested in VICE (2- and 4-bot tables, themes, menu, quit)

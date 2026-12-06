@@ -47,8 +47,10 @@ fujinet-relay.m0n.de
 It's saved on the disk, so you only type it once. Press **S** at the startup
 screen to change it.
 
-The public relay sleeps when nobody uses it. The first request after a while
-can fail while it wakes up; try again a few seconds later.
+The public relay sleeps when nobody uses it, and answers the first request
+after a while with 503 while it wakes up. Every program asks again, up to 5
+more times, 3 seconds apart, so the first screen may take a few seconds
+longer.
 
 You can also run your own relay on a Mac, in Docker or on Heroku:
 [fujinet-uci-relay](https://github.com/sidchoudhuri/fujinet-uci-relay).
