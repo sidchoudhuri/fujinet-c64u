@@ -31,7 +31,8 @@
 - [ ] Battleship (pushed): tested on hardware; a full game to the end screen
 - [x] Blackjack: new C64 port from the Atari client, tested in VICE (2- and 4-bot tables, themes, menu, quit)
 - [ ] Blackjack: tested on hardware
-- [ ] Fujirkle: new C64 port
+- [x] Fujirkle: new C64 port from the Atari client, tested in VICE (2-bot table, keeping, rolling, banking, menu)
+- [ ] Fujirkle: tested on hardware
 
 ## Hub
 - [x] README, DEVLOG, ROADMAP

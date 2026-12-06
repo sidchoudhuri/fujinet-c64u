@@ -19,7 +19,7 @@ back to the FujiNet team as a pull request.
 | **Texas Hold'em** | Poker | [fujinet-texasholdem](https://github.com/sidchoudhuri/fujinet-texasholdem/tree/c64u) (`c64u`) | `texasholdem-c64u.d64` | VICE only |
 | **Battleship** | Fuji Battleship, up to four players | [fujinet-battleship](https://github.com/sidchoudhuri/fujinet-battleship/tree/c64u) (`c64u`) | `battleship-c64u.d64` | VICE only |
 | **Blackjack** | Blackjack against the dealer, up to five players | [fujinet-blackjack](https://github.com/sidchoudhuri/fujinet-blackjack/tree/c64u) (`c64u`) | `blackjack-c64u.d64` | VICE only |
-| **Fujirkle** | A push-your-luck dice game | [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle) | | Planned |
+| **Fujirkle** | A push-your-luck dice game, against people and bots | [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle/tree/c64u) (`c64u`) | `fujirkle-c64u.d64` | VICE only |
 
 The disks are in [Releases](https://github.com/sidchoudhuri/fujinet-c64u/releases).
 
