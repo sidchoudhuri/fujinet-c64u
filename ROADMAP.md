@@ -39,6 +39,20 @@
 - [ ] Disks in Releases
 - [ ] Topics on the hub, relay and forks (fujinet-c64u)
 
-## Later
+## WOPR (planned, not started)
+
+The WarGames games for FujiNet, from the WOPR games in the Lexi Discord bot.
+
+- [ ] New public repo `fujinet-wopr` (GPL v3, credit "Sid Choudhuri (m0nde)"), with the server and the clients
+- [ ] `server/`: a small Node server with copies of the WOPR game modules and Joshua's lines, without the Discord, Postgres and room code. HTTP for any FujiNet machine: start a session, send a typed line, get Joshua's new lines and the current board or table
+- [ ] Sessions: one per machine, kept 7 days in memory, not shared with Discord
+- [ ] Games open to anyone; free chat with Joshua (OpenAI) only with a key from a list in the server's config, asked for once on the C64 and kept on disk; without one, other typing gets a fixed WOPR line. The OpenAI key stays in the server's config
+- [ ] Hosting: its own Heroku app (e.g. wopr.m0n.de), reached through the relay; can run on a Mac first
+- [ ] `c64/`: C64 Ultimate client, reusing the card games' network code (server prompt, relay, 503 retry, settings on disk). Green capitals on black, Joshua's replies typing out with teletype clicks on the SID; LIST GAMES, HELP, MENU
+- [ ] Round 1: tic-tac-toe (drawn board, Joshua plays perfectly, plays himself after three draws) and Global Thermonuclear War (in the terminal)
+- [ ] Later rounds: checkers, chess and the card tables (Black Jack, Poker, Gin Rummy, Hearts, Bridge) on drawn screens; Falken's Maze and the war simulations in the terminal
+- [ ] Clients for other FujiNet machines
+- [ ] Hub row for WOPR
+
 - [ ] News, Lobby and other apps with C64 clients
 - [ ] A general fujinet-lib backend for the Command Interface

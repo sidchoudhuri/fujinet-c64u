@@ -37,3 +37,4 @@
 - Pushed: fujinet-fujirkle branch c64u, and the hub.
 - Relay wake: every program (5 Card Stud, ISS/APOD, Fujitzee, Texas Hold'em, Battleship, Blackjack, Fujirkle) now asks again when the relay answers 503 while waking, up to 5 more times, 3 seconds apart on the jiffy clock. Tested in VICE with a stand-in that answers 503 three times: 5 Card Stud (3-4 seconds apart in real time, then the table list) and Fujirkle.
 - Texas Hold'em: the C64 welcome screen says "texas holdem" instead of "5 card stud" (the C64 character set has no apostrophe).
+- WOPR: planned the WarGames games for FujiNet from the Lexi bot's WOPR (new public fujinet-wopr repo, Node server, C64 Ultimate client, tic-tac-toe and Global Thermonuclear War first). Kept in the ROADMAP for later; nothing built.
