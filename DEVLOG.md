@@ -34,3 +34,10 @@
 - Lesson: turning the screen on with VIC.ctrl1 |= 0x10 can set the raster compare's 9th bit (read while the raster is past line 255) and stop a raster interrupt for good. Mask bit 7.
 - Pushed: fujinet-blackjack branch c64u, and the hub.
 - Fujirkle: new C64 port (it had none), fork of FujiNetWIFI/fujinet-fujirkle, branch c64u. Same approach as Fujitzee: the Atari client's character set in multicolour text mode, the dice strip on the 25-row layout the other 40-column clients use (the Atari moves it down a row), the Atari's sounds on the SID, network and app keys through the Ultimate (CUSTOM_FUJINET_CALLS). The dice cursor is drawn in characters on every platform, so no sprites. Tested in VICE against the Fujirkle server built from FujiNetWIFI/servers: setup, both help pages, table list, AI Room 2 bots, ready up, keeping dice, rolling, banking, bots' turns, the menu.
+
+## 2026-12-18
+- WiC64 on the Ultimate: run WiC64 programs and the WiC64 portal through the Command Interface, with no WiC64 and no firmware changes. Fork sidchoudhuri/wic64-library (WiC64 team's library v1.3.0), work on branch `uci`.
+- Ultimate firmware (GideonZ/1541ultimate) has no WiC64 support. Its userport goes through an external I/O chip, so emulating a WiC64 on the userport would mean an FPGA change. Its Command Interface has a network target (3, TCP/UDP) and, from firmware 3.15, an HTTP target ($06); the HTTP target accepts https:// URLs but has no TLS, so HTTPS still goes through the relay.
+- VICE's WiC64 emulation (src/userport/userport_wic64.c) is the model for the relay's /wic64 route and gives the expected results for testing.
+- Plan: the relay answers WiC64 requests and patches userport code in WiC64 programs as they download, so the C64 side is a small Command Interface pipe in place of the userport routines.
+- wic-launcher25.prg (V2.5) taken apart: hand-written, legacy "W" protocol (GET_IP $06, HTTP GET $01), Wi-Fi setup screens, then fetches http://x.wic64.net/menue.prg and runs it from a receive loop at $0334. It will be replaced by a UCI launcher rather than patched. Next: the portal itself (menue.prg).

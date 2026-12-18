@@ -34,6 +34,17 @@
 - [x] Fujirkle: new C64 port from the Atari client, tested in VICE (2-bot table, keeping, rolling, banking, menu)
 - [ ] Fujirkle: tested on hardware
 
+## WiC64
+- [x] Fork: sidchoudhuri/wic64-library, branch `uci`
+- [x] Launcher (wic-launcher25.prg) taken apart: hand-written legacy "W" protocol, fetches http://x.wic64.net/menue.prg and runs it
+- [ ] Portal (menue.prg) taken apart: how it talks to the WiC64 and loads programs
+- [ ] Relay /wic64 route: answers WiC64 requests (legacy "W" and current "R"/"E"), modelled on VICE's WiC64 emulation
+- [ ] Relay patches userport code in WiC64 programs as they download (library and hand-written)
+- [ ] UCI launcher: checks the Command Interface, fetches the portal through the relay, runs it
+- [ ] UCI build of wic64-library (same API), for programs built from source
+- [ ] Tested in VICE: WiC64 emulation for expected results, UCI test rig for the UCI build
+- [ ] Tested on hardware (C64 Ultimate, U64 Elite II)
+
 ## Hub
 - [x] README, DEVLOG, ROADMAP
 - [ ] Disks in Releases
