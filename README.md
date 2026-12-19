@@ -33,8 +33,9 @@ userport code in WiC64 programs for calls into that KERNAL as they download,
 so the portal and the programs it loads run as they are. `LOAD"URL"` loads
 straight from the web, as on the WiC64 team's KERNAL.
 
-It works in VICE (the WiC64 team's test suite passes, the portal starts) and
-hasn't been tried on hardware yet; see [ROADMAP.md](ROADMAP.md).
+The WiC64 portal from x.wic64.net runs on an Ultimate 64 Elite II this way,
+through the relay on Heroku. Crunched (packed) programs aren't patched yet;
+see [ROADMAP.md](ROADMAP.md).
 Code: the KERNAL in [wic64-library](https://github.com/sidchoudhuri/wic64-library/tree/uci/uci)
 (`uci`), a fork of the WiC64 team's library, and the relay's `/wic64` route in
 [fujinet-uci-relay](https://github.com/sidchoudhuri/fujinet-uci-relay/tree/wic64) (`wic64`).

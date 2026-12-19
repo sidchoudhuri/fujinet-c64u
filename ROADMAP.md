@@ -42,8 +42,11 @@
 - [x] Relay swaps userport code in WiC64 programs as they download (library and hand-written)
 - [x] UCI WiC64 KERNAL: jump table at $F72C, HTTP over the network target, LOAD"URL" from device 1
 - [x] Tested in VICE: WiC64 test suite (6 of 6), launcher and portal load and start; same results as VICE's own WiC64 emulation
-- [ ] Relay's `wic64` branch deployed to Heroku (fujinet-relay.m0n.de)
-- [ ] Tested on hardware (C64 Ultimate, U64 Elite II), with the real portal at x.wic64.net
+- [x] Relay's `wic64` branch deployed to Heroku (fujinet-relay.m0n.de)
+- [x] U64 Elite II: the real portal at x.wic64.net runs (login menu)
+- [ ] C64 Ultimate
+- [ ] Crunched programs (e.g. the Leisure Suit Larry demo says "No WiC64 found"): patch the unpacker so the KERNAL swaps the userport code in memory before the program starts
+- [ ] Speed on hardware, and whether streamed speech (MEX) keeps up through Heroku
 - [ ] WiC64 user authentication (%auth, GET_AUTH), then report firmware 2.2.0
 - [ ] Programs that switch the KERNAL out: their own patches
 - [ ] UCI build of wic64-library (same API), for programs built from source
