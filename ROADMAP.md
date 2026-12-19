@@ -37,13 +37,16 @@
 ## WiC64
 - [x] Fork: sidchoudhuri/wic64-library, branch `uci`
 - [x] Launcher (wic-launcher25.prg) taken apart: hand-written legacy "W" protocol, fetches http://x.wic64.net/menue.prg and runs it
-- [ ] Portal (menue.prg) taken apart: how it talks to the WiC64 and loads programs
-- [ ] Relay /wic64 route: answers WiC64 requests (legacy "W" and current "R"/"E"), modelled on VICE's WiC64 emulation
-- [ ] Relay patches userport code in WiC64 programs as they download (library and hand-written)
-- [ ] UCI launcher: checks the Command Interface, fetches the portal through the relay, runs it
+- [x] Portal (menue.prg) taken apart: legacy "W" code copied to $C000, the WiC64 library only for a firmware version check; programs load through a receive loop at $0334
+- [x] Relay /wic64 route (relay 1.4.0, branch `wic64`): answers WiC64 requests (legacy "W", standard "R", extended "E") as the WiC64 firmware does
+- [x] Relay swaps userport code in WiC64 programs as they download (library and hand-written)
+- [x] UCI WiC64 KERNAL: jump table at $F72C, HTTP over the network target, LOAD"URL" from device 1
+- [x] Tested in VICE: WiC64 test suite (6 of 6), launcher and portal load and start; same results as VICE's own WiC64 emulation
+- [ ] Relay's `wic64` branch deployed to Heroku (fujinet-relay.m0n.de)
+- [ ] Tested on hardware (C64 Ultimate, U64 Elite II), with the real portal at x.wic64.net
+- [ ] WiC64 user authentication (%auth, GET_AUTH), then report firmware 2.2.0
+- [ ] Programs that switch the KERNAL out: their own patches
 - [ ] UCI build of wic64-library (same API), for programs built from source
-- [ ] Tested in VICE: WiC64 emulation for expected results, UCI test rig for the UCI build
-- [ ] Tested on hardware (C64 Ultimate, U64 Elite II)
 
 ## Hub
 - [x] README, DEVLOG, ROADMAP

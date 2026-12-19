@@ -26,12 +26,18 @@ The disks are in [Releases](https://github.com/sidchoudhuri/fujinet-c64u/release
 ## WiC64 (in progress)
 
 The same idea for the **WiC64**: running WiC64 programs and the WiC64 portal
-on the Ultimate with no WiC64 and no firmware changes. Each WiC64 request goes
-through the Command Interface to the relay, which answers it as a WiC64 would,
-and the relay swaps the userport code in WiC64 programs for Command Interface
-code as they download. Nothing works yet; see [ROADMAP.md](ROADMAP.md).
-Code: [wic64-library](https://github.com/sidchoudhuri/wic64-library/tree/uci)
-(`uci`), a fork of the WiC64 team's library.
+on the Ultimate with no WiC64 and no firmware changes. A custom KERNAL (the
+UCI WiC64 KERNAL) sends each WiC64 request through the Command Interface to
+the relay, which answers it as a WiC64 would. The relay also swaps the
+userport code in WiC64 programs for calls into that KERNAL as they download,
+so the portal and the programs it loads run as they are. `LOAD"URL"` loads
+straight from the web, as on the WiC64 team's KERNAL.
+
+It works in VICE (the WiC64 team's test suite passes, the portal starts) and
+hasn't been tried on hardware yet; see [ROADMAP.md](ROADMAP.md).
+Code: the KERNAL in [wic64-library](https://github.com/sidchoudhuri/wic64-library/tree/uci/uci)
+(`uci`), a fork of the WiC64 team's library, and the relay's `/wic64` route in
+[fujinet-uci-relay](https://github.com/sidchoudhuri/fujinet-uci-relay/tree/wic64) (`wic64`).
 
 ## What you need
 
@@ -81,7 +87,7 @@ The game code itself stays the FujiNet team's.
   [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle): forks of FujiNet's game repos, each
   with its work on a `c64u` branch
 - [wic64-library](https://github.com/sidchoudhuri/wic64-library): fork of the
-  WiC64 team's library, with the Command Interface build on a `uci` branch
+  WiC64 team's library, with the UCI WiC64 KERNAL on a `uci` branch
 
 See [DEVLOG.md](DEVLOG.md) for what's been done and [ROADMAP.md](ROADMAP.md)
 for what's next.
