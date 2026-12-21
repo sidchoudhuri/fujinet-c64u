@@ -71,5 +71,21 @@ The WarGames games for FujiNet, from the WOPR games in the Lexi Discord bot.
 - [ ] Clients for other FujiNet machines
 - [ ] Hub row for WOPR
 
+## Internet apps from bbs.m0n.de (planned, not started)
+
+Apps modelled on bbs.m0n.de's internet services, written once against fujinet-lib so they run on FujiNet machines (Atari, Apple II, CoCo, ADAM, Commodore IEC) and on the C64 Ultimate alike. The relay fetches and trims the data (and converts pictures), with caching as the BBS does; the routes live in fujinet-uci-relay, not the BBS. Each app on its own branch of the fujinet-apps fork, in its own folder, like iss-apod. Apps FujiNet already has (Wikipedia, news, weather) are not duplicated.
+
+- [ ] First: a fujinet-lib backend for the Command Interface, so fujinet-lib programs run on the C64 Ultimate through UCI and the relay with no FujiNet adapter
+- [ ] Earthquakes and aurora as pages in FujiNet's weather app, not a new app (FujiNet has no earthquake or aurora app):
+  - [ ] Fork FujiNetWIFI/fujinet-weather (Sid forks it, like the game repos)
+  - [ ] Ask the FujiNet team first: pages in the weather app or a separate app, and whether text-only pages on most machines are fine
+  - [ ] Earthquakes page: recent quakes, nearest to you first, magnitude and time (USGS feed, JSON, fetched directly by a FujiNet adapter)
+  - [ ] Aurora page: Kp now, storm level, the chance at your location (NOAA, JSON); both pages use the weather app's own location (IP lookup or latitude/longitude)
+  - [ ] Shared across the app's platforms (Atari, ADAM, C64, CoCo, Apple II, VIC-20)
+  - [ ] Later: the quake world map and NOAA's OVATION aurora map, through a route that converts pictures for each machine
+  - [ ] Pull request to FujiNetWIFI/fujinet-weather
+  - [ ] On the C64 Ultimate once the Command Interface backend for fujinet-lib is done
+
+## Later
+
 - [ ] News, Lobby and other apps with C64 clients
-- [ ] A general fujinet-lib backend for the Command Interface
