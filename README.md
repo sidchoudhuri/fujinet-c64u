@@ -23,6 +23,23 @@ back to the FujiNet team as a pull request.
 
 The disks are in [Releases](https://github.com/sidchoudhuri/fujinet-c64u/releases).
 
+## WiC64 (in progress)
+
+The same idea for the **WiC64**: running WiC64 programs and the WiC64 portal
+on the Ultimate with no WiC64 and no firmware changes. A custom KERNAL (the
+UCI WiC64 KERNAL) sends each WiC64 request through the Command Interface to
+the relay, which answers it as a WiC64 would. The relay also swaps the
+userport code in WiC64 programs for calls into that KERNAL as they download,
+so the portal and the programs it loads run as they are. `LOAD"URL"` loads
+straight from the web, as on the WiC64 team's KERNAL.
+
+The WiC64 portal from x.wic64.net runs on an Ultimate 64 Elite II this way,
+through the relay on Heroku. Crunched (packed) programs aren't patched yet;
+see [ROADMAP.md](ROADMAP.md).
+Code: the KERNAL in [wic64-library](https://github.com/sidchoudhuri/wic64-library/tree/uci/uci)
+(`uci`), a fork of the WiC64 team's library, and the relay's `/wic64` route in
+[fujinet-uci-relay](https://github.com/sidchoudhuri/fujinet-uci-relay/tree/wic64) (`wic64`).
+
 ## What you need
 
 - A **Commodore 64 Ultimate**, an **Ultimate 64**, or a C64 with an
@@ -72,6 +89,8 @@ The game code itself stays the FujiNet team's.
   [fujinet-battleship](https://github.com/sidchoudhuri/fujinet-battleship), [fujinet-blackjack](https://github.com/sidchoudhuri/fujinet-blackjack),
   [fujinet-fujirkle](https://github.com/sidchoudhuri/fujinet-fujirkle): forks of FujiNet's game repos, each
   with its work on a `c64u` branch
+- [wic64-library](https://github.com/sidchoudhuri/wic64-library): fork of the
+  WiC64 team's library, with the UCI WiC64 KERNAL on a `uci` branch
 
 See [DEVLOG.md](DEVLOG.md) for what's been done and [ROADMAP.md](ROADMAP.md)
 for what's next.
@@ -82,7 +101,8 @@ The games and apps are by the [FujiNet](https://fujinet.online) team
 ([FujiNetWIFI](https://github.com/FujiNetWIFI)) and its contributors,
 including 5 Card Stud by Eric Carr, which the other card and dice games build
 on, Blackjack by Rich Stephens, and the ISS tracker by Thomas Cherryhomes. Each fork's README has its
-full credits. The C64
+full credits. The WiC64 library and portal are by the
+[WiC64 team](https://github.com/WiC64-Team). The C64
 Ultimate ports, the APOD viewer and the relay are by Sid Choudhuri (m0nde).
 
 ## License

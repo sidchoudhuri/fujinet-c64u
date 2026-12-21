@@ -34,6 +34,23 @@
 - [x] Fujirkle: new C64 port from the Atari client, tested in VICE (2-bot table, keeping, rolling, banking, menu)
 - [ ] Fujirkle: tested on hardware
 
+## WiC64
+- [x] Fork: sidchoudhuri/wic64-library, branch `uci`
+- [x] Launcher (wic-launcher25.prg) taken apart: hand-written legacy "W" protocol, fetches http://x.wic64.net/menue.prg and runs it
+- [x] Portal (menue.prg) taken apart: legacy "W" code copied to $C000, the WiC64 library only for a firmware version check; programs load through a receive loop at $0334
+- [x] Relay /wic64 route (relay 1.4.0, branch `wic64`): answers WiC64 requests (legacy "W", standard "R", extended "E") as the WiC64 firmware does
+- [x] Relay swaps userport code in WiC64 programs as they download (library and hand-written)
+- [x] UCI WiC64 KERNAL: jump table at $F72C, HTTP over the network target, LOAD"URL" from device 1
+- [x] Tested in VICE: WiC64 test suite (6 of 6), launcher and portal load and start; same results as VICE's own WiC64 emulation
+- [x] Relay's `wic64` branch deployed to Heroku (fujinet-relay.m0n.de)
+- [x] U64 Elite II: the real portal at x.wic64.net runs (login menu)
+- [ ] C64 Ultimate
+- [ ] Crunched programs (e.g. the Leisure Suit Larry demo says "No WiC64 found"): patch the unpacker so the KERNAL swaps the userport code in memory before the program starts
+- [ ] Speed on hardware, and whether streamed speech (MEX) keeps up through Heroku
+- [ ] WiC64 user authentication (%auth, GET_AUTH), then report firmware 2.2.0
+- [ ] Programs that switch the KERNAL out: their own patches
+- [ ] UCI build of wic64-library (same API), for programs built from source
+
 ## Hub
 - [x] README, DEVLOG, ROADMAP
 - [ ] Disks in Releases
